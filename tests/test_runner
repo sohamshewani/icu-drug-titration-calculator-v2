@@ -1,0 +1,14 @@
+import unittest
+
+from ui.cli import run_cli
+from ui.web import run_web
+
+
+class TestRunner(unittest.TestCase):
+    def test_cli(self):
+        result = run_cli()
+        self.assertTrue(result)
+
+    def test_web(self):
+        result = run_web()
+        self.assertTrue(result)

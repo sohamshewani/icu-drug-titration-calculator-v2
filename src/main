@@ -1,0 +1,21 @@
+from calculators.dosage_calculator import calculate_dosage
+from calculators.interaction_validator import validate_interactions
+from models.patient import Patient
+from models.drug import Drug
+from ui.web import run_web
+from ui.cli import run_cli
+
+if __name__ == '__main__':
+    # Example of running web interface
+    run_web()
+    
+    # Example of running CLI
+    # run_cli()
+    
+    # Example of calculating dosage
+    # patient = Patient()
+    # drug = Drug()
+    # calculate_dosage(patient, drug)
+    
+    # Example of validating interactions
+    # validate_interactions(drug1, drug2)
